@@ -13,7 +13,7 @@ Nous avons la chance d'avoir, à la prison où je suis bénévole, **Python**.
 Vous trouverez ici **2 PDF** assez complets qui permettront à des détenues d'utiliser Python et d'apprendre de manière ludique. Il y aura aussi une version pour intervenant, avec les corrections et explications.
 
 - 📘 [Cours Apprendre Python](./Cours_Python_Debutants.pdf) : pour les détenues
-- 📗 [Version intervenant](./Guide_Intervenant_Debutants.pdf) : avec corrections et explications
+- 📗 [Version intervenant](./Guide_Intervenant_Python_Debutants.pdf) : avec corrections et explications
 
 ## 💬 Retours
 

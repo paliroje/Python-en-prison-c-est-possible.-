@@ -15,12 +15,6 @@ Vous trouverez ici **2 PDF** assez complets qui permettront à des détenues d'u
 - 📘 [Cours Apprendre Python](./Apprendre-Python.pdf) : pour les détenues
 - 📗 [Version intervenant](./Guide-Intervenant.pdf) : avec corrections et explications
 
-> Remplace les noms de fichiers par ceux que tu as réellement déposés dans le dépôt.
-
-## 🛠️ Logiciels
-
-Le cours fonctionne hors ligne avec ce qui est disponible en prison : [EduPython](https://edupython.tuxfamily.org/) et [Visual Studio Code](https://code.visualstudio.com/).
-
 ## 💬 Retours
 
 N'hésitez pas à me faire des retours : leojean2105@gmail.com
